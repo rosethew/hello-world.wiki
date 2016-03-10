@@ -1,4 +1,4 @@
 Welcome to the hello-world wiki!
 
-_### ## ### **Digicel CoderDojo**_
+### _Digicel CoderDojo_
 
